@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+
+{% block title %}{{ topic.title }} | TestDev Academy{% endblock %}
+
+{% block content %}
+<section class="detail-hero">
+    <div class="container">
+        <a class="back-link" href="{{ url_for('index') }}#topics">← Back to all topics</a>
+        <p class="eyebrow">{{ topic.category }}</p>
+        <h1>{{ topic.title }}</h1>
+        <p class="detail-summary">{{ topic.summary }}</p>
+        <div class="detail-meta">
+            <span>{{ topic.level }}</span>
+            <span aria-hidden="true">·</span>
+            <span>{{ topic.duration }} learning guide</span>
+        </div>
+    </div>
+</section>
+
+<section class="detail-section">
+    <div class="container detail-grid">
+        <div class="detail-main">
+            <section class="content-panel">
+                <p class="eyebrow">WHAT YOU'LL LEARN</p>
+                <h2>Key outcomes</h2>
+                <ul class="outcome-list">
+                    {% for outcome in topic.outcomes %}
+                    <li><span class="list-check" aria-hidden="true">✓</span>{{ outcome }}</li>
+                    {% endfor %}
+                </ul>
+            </section>
+            <section class="exercise-panel">
+                <p class="eyebrow">PUT IT INTO PRACTICE</p>
+                <h2>Your mini exercise</h2>
+                <p>{{ topic.exercise }}</p>
+            </section>
+        </div>
+
+        <aside class="resources-panel">
+            <p class="eyebrow">KEEP EXPLORING</p>
+            <h2>Trusted resources</h2>
+            <p class="resources-intro">Continue learning from these official guides and references.</p>
+            <ul class="resource-list">
+                {% for resource in topic.resources %}
+                <li>
+                    <a href="{{ resource.url }}" target="_blank" rel="noopener noreferrer">
+                        <span>{{ resource.title }}</span>
+                        <span class="external-arrow" aria-hidden="true">↗</span>
+                    </a>
+                </li>
+                {% endfor %}
+            </ul>
+            <a class="back-to-library" href="{{ url_for('index') }}#topics">Browse more topics <span aria-hidden="true">→</span></a>
+        </aside>
+    </div>
+</section>
+{% endblock %}

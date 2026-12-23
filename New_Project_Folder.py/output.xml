@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.5.1 (Python 3.15.2 on win32)" generated="2026-12-16T14:29:51.118447" rpa="false" schemaversion="5">
+<suite id="s1" name="AI Robot Framework" source="C:\Users\aditi.srivastava\Downloads\Code\New_Project_Folder.py\AI_Robot_Framework.robot">
+<kw name="Open SauceDemo" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-16T14:29:53.554772" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-12-16T14:29:53.552814" elapsed="5.534450"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-12-16T14:30:00.093591" level="INFO">Slept 1 second.</msg>
+<arg>${STEP_DELAY}</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="PASS" start="2026-12-16T14:29:59.088315" elapsed="1.005601"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-12-16T14:30:00.094420" elapsed="0.052796"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-12-16T14:30:01.149428" level="INFO">Slept 1 second.</msg>
+<arg>${STEP_DELAY}</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="PASS" start="2026-12-16T14:30:00.147761" elapsed="1.001974"/>
+</kw>
+<status status="PASS" start="2026-12-16T14:29:53.548425" elapsed="7.601679"/>
+</kw>
+<test id="s1-t1" name="Sort By Price And Add Second Last Product To Cart" line="24">
+<kw name="Return To Login Page" type="SETUP">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-12-16T14:30:01.157828" level="INFO">Opening url 'https://www.saucedemo.com/'</msg>
+<arg>${BASE_URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-12-16T14:30:01.157403" elapsed="0.127153"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-12-16T14:30:02.288033" level="INFO">Slept 1 second.</msg>
+<arg>${STEP_DELAY}</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="PASS" start="2026-12-16T14:30:01.286031" elapsed="1.002248"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${LOGIN_BUTTON}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-16T14:30:02.288681" elapsed="0.126097"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-12-16T14:30:03.416710" level="INFO">Slept 1 second.</msg>
+<arg>${STEP_DELAY}</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="PASS" start="2026-12-16T14:30:02.415335" elapsed="1.002070"/>
+</kw>
+<status status="PASS" start="2026-12-16T14:30:01.152010" elapsed="2.265694"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-16T14:30:03.419149" level="INFO">Typing text 'standard_user' into text field 'id=user-name'.</msg>
+<arg>${USERNAME_FIELD}</arg>
+<arg>${STANDARD_USER}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-16T14:30:03.418295" elapsed="0.543240"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-12-16T14:30:04.964090" level="INFO">Slept 1 second.</msg>
+<arg>${STEP_DELAY}</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="PASS" start="2026-12-16T14:30:03.962169" elapsed="1.002229"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-12-16T14:30:04.965819" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2026-12-16T14:30:05.076234" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${PASSWORD_FIELD}</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-16T14:30:04.964983" elapsed="0.292056"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-12-16T14:30:06.259030" level="INFO">Slept 1 second.</msg>
+<arg>${STEP_DELAY}</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="PASS" start="2026-12-16T14:30:05.257429" elapsed="1.001853"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-12-16T14:30:06.260358" level="INFO">Clicking button 'id=login-button'.</msg>
+<arg>${LOGIN_BUTTON}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-16T14:30:06.259701" elapsed="0.227863"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-12-16T14:30:07.489410" level="INFO">Slept 1 second.</msg>
+<arg>${STEP_DELAY}</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="PASS" start="2026-12-16T14:30:06.488044" elapsed="1.001535"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${INVENTORY_LIST}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-16T14:30:07.489861" elapsed="0.044089"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-12-16T14:30:08.535482" level="INFO">Slept 1 second.</msg>
+<arg>${STEP_DELAY}</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="PASS" start="2026-12-16T14:30:07.534350" elapsed="1.001351"/>
+</kw>
+<kw name="Select From List By Label" owner="SeleniumLibrary">
+<msg time="2026-12-16T14:30:08.536702" level="INFO">Selecting options from selection list 'css=select[aria-label="Sort products"]' by label Price (low to high).</msg>
+<arg>${SORT_DROPDOWN}</arg>
+<arg>Price (low to high)</arg>
+<doc>Selects options from selection list ``locator`` by ``labels``.</doc>
+<status status="PASS" start="2026-12-16T14:30:08.536075" elapsed="0.320044"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-12-16T14:30:09.857935" level="INFO">Slept 1 second.</msg>
+<arg>${STEP_DELAY}</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="PASS" start="2026-12-16T14:30:08.856635" elapsed="1.001507"/>
+</kw>
+<kw name="Get Selected List Label" owner="SeleniumLibrary">
+<msg time="2026-12-16T14:30:10.075477" level="INFO">${selected_sort} = Price (low to high)</msg>
+<var>${selected_sort}</var>
+<arg>${SORT_DROPDOWN}</arg>
+<doc>Returns the label of selected option from selection list ``locator``.</doc>
+<status status="PASS" start="2026-12-16T14:30:09.858523" elapsed="0.217104"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-12-16T14:30:11.077475" level="INFO">Slept 1 second.</msg>
+<arg>${STEP_DELAY}</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="PASS" start="2026-12-16T14:30:10.076107" elapsed="1.001721"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${selected_sort}</arg>
+<arg>Price (low to high)</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-12-16T14:30:11.078463" elapsed="0.001087"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-12-16T14:30:12.081884" level="INFO">Slept 1 second.</msg>
+<arg>${STEP_DELAY}</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="PASS" start="2026-12-16T14:30:11.080014" elapsed="1.002214"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${SECOND_LAST_PRODUCT_BUTTON}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-12-16T14:30:12.082636" elapsed="0.324459"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-12-16T14:30:13.408856" level="INFO">Slept 1 second.</msg>
+<arg>${STEP_DELAY}</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="PASS" start="2026-12-16T14:30:12.407551" elapsed="1.001524"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-12-16T14:30:13.410085" level="INFO">Clicking button 'css=.inventory_list .inventory_item:nth-last-child(2) button'.</msg>
+<arg>${SECOND_LAST_PRODUCT_BUTTON}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-16T14:30:13.409471" elapsed="0.214535"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-12-16T14:30:14.626080" level="INFO">Slept 1 second.</msg>
+<arg>${STEP_DELAY}</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="PASS" start="2026-12-16T14:30:13.624681" elapsed="1.001630"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${CART_BADGE}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-16T14:30:14.626718" elapsed="0.040846"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-12-16T14:30:15.668872" level="INFO">Slept 1 second.</msg>
+<arg>${STEP_DELAY}</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="PASS" start="2026-12-16T14:30:14.667939" elapsed="1.001169"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-12-16T14:30:15.670132" level="INFO">Verifying element 'css=.shopping_cart_badge' contains exact text '1'.</msg>
+<arg>${CART_BADGE}</arg>
+<arg>1</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-12-16T14:30:15.669498" elapsed="0.036117"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-12-16T14:30:16.706639" level="INFO">Slept 1 second.</msg>
+<arg>${STEP_DELAY}</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="PASS" start="2026-12-16T14:30:15.705920" elapsed="1.000926"/>
+</kw>
+<status status="PASS" start="2026-12-16T14:30:01.150454" elapsed="15.556777"/>
+</test>
+<kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-12-16T14:30:16.708586" elapsed="2.723314"/>
+</kw>
+<doc>Logs in, sorts by price, and adds the second-last product to the cart.</doc>
+<status status="PASS" start="2026-12-16T14:29:51.124651" elapsed="28.307592"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="AI Robot Framework" id="s1" pass="1" fail="0" skip="0">AI Robot Framework</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A practical learning library for software testing and development.">
+    <title>{% block title %}TestDev Academy{% endblock %}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-content">
+            <a class="brand" href="{{ url_for('index') }}" aria-label="TestDev Academy home">
+                <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+                <span>testdev<span class="brand-accent">academy</span></span>
+            </a>
+            <nav aria-label="Main navigation">
+                <a href="{{ url_for('index') }}#topics">Explore topics</a>
+                <a class="nav-cta" href="{{ url_for('index') }}#about">About the library</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <a class="brand footer-brand" href="{{ url_for('index') }}">
+                <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+                <span>testdev<span class="brand-accent">academy</span></span>
+            </a>
+            <p>Learn a little. Build something. Test what matters.</p>
+        </div>
+    </footer>
+    <script src="{{ url_for('static', filename='app.js') }}" defer></script>
+</body>
+</html>

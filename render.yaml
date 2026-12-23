@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: learning-test-dev-academy
+    runtime: python
+    rootDir: Software_Testing_Development_Website
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn Learning_app:app --bind 0.0.0.0:$PORT
+    healthCheckPath: /
+    domains:
+      - learningtestdevacademy.com

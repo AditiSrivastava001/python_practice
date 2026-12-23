@@ -1,0 +1,92 @@
+{% extends "base.html" %}
+
+{% block title %}Learn software testing and development | TestDev Academy{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <div class="container hero-grid">
+        <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> YOUR PRACTICAL LEARNING LIBRARY</p>
+            <h1>Build better software.<br><span>Test with confidence.</span></h1>
+            <p class="hero-description">
+                A friendly place to learn software testing and development,
+                one useful topic at a time.
+            </p>
+            <a class="button button-primary" href="#topics">Explore the library <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="code-card">
+                <div class="code-card-top"><span></span><span></span><span></span></div>
+                <p><span class="code-purple">def</span> build_quality():</p>
+                <p class="code-indent"><span class="code-green">learn</span>()</p>
+                <p class="code-indent"><span class="code-green">test</span>()</p>
+                <p class="code-indent"><span class="code-green">improve</span>()</p>
+                <p class="code-cursor">▌</p>
+            </div>
+            <div class="floating-check">✓ <span>tested</span></div>
+            <div class="floating-bracket">{ }</div>
+        </div>
+    </div>
+</section>
+
+<section class="library-section" id="topics">
+    <div class="container">
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">THE LEARNING LIBRARY</p>
+                <h2>Find your next topic</h2>
+                <p class="section-description">Start with the fundamentals or jump into a tool you want to learn.</p>
+            </div>
+            <p class="topic-count"><strong>{{ topics|length }}</strong><span>guided topics</span></p>
+        </div>
+
+        <div class="library-controls">
+            <label class="search-box">
+                <span class="search-icon" aria-hidden="true">⌕</span>
+                <span class="visually-hidden">Search topics</span>
+                <input id="topic-search" type="search" placeholder="Search testing, Python, automation..." autocomplete="off">
+                <kbd>/</kbd>
+            </label>
+            <div class="filter-list" role="group" aria-label="Filter topics by category">
+                <button class="filter-button active" type="button" data-category="all" aria-pressed="true">All topics</button>
+                {% for category in categories %}
+                <button class="filter-button" type="button" data-category="{{ category }}" aria-pressed="false">{{ category }}</button>
+                {% endfor %}
+            </div>
+        </div>
+
+        <div class="topic-grid" id="topic-grid">
+            {% for topic in topics %}
+            <article class="topic-card" data-category="{{ topic.category }}" data-search="{{ topic.title }} {{ topic.category }} {{ topic.summary }} {{ topic.level }}">
+                <a class="topic-card-link" href="{{ url_for('topic_detail', slug=topic.slug) }}">
+                    <div class="card-topline">
+                        <span class="category-label">{{ topic.category }}</span>
+                        <span class="card-arrow" aria-hidden="true">↗</span>
+                    </div>
+                    <h3>{{ topic.title }}</h3>
+                    <p class="card-summary">{{ topic.summary }}</p>
+                    <div class="card-meta">
+                        <span>{{ topic.level }}</span>
+                        <span class="meta-separator" aria-hidden="true">·</span>
+                        <span>{{ topic.duration }}</span>
+                    </div>
+                </a>
+            </article>
+            {% endfor %}
+        </div>
+        <p class="empty-state" id="empty-state" hidden>No topics match your search. Try another word or category.</p>
+    </div>
+</section>
+
+<section class="about-section" id="about">
+    <div class="container about-panel">
+        <div>
+            <p class="eyebrow">LEARN BY DOING</p>
+            <h2>Small lessons. Real skills.</h2>
+        </div>
+        <p>Each topic pairs a clear starting point with practical outcomes, a hands-on exercise, and links to trusted documentation. Use it as a map for your learning journey.</p>
+    </div>
+</section>
+{% endblock %}
